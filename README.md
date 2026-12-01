@@ -1,3 +1,5 @@
+![Organizador de Notas Fiscais](github-capa-organizador-nf@2x.png)
+
 # 🧾 Organizador de Notas Fiscais
 
 Programa em Python que transforma uma pasta bagunçada de notas fiscais eletrônicas (NF-e) em arquivos **organizados por fornecedor**, com **nomes padronizados** e um **relatório em Excel** pronto para a contabilidade.
