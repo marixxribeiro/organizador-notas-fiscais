@@ -81,6 +81,10 @@ python organizador.py
 - [ ] Validar o CNPJ do emitente
 - [ ] Criar uma interface visual
 
+## 📊 Relatório gerado
+
+![Relatório em Excel gerado pelo programa](relatorio.png)
+
 ---
 
 Feito por **Mari Ribeiro** 🌸
