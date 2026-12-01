@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+    <infNFe Id="NFe31261012345678000195550010000010001428688283" versao="4.00">
+      <ide>
+        <cUF>31</cUF>
+        <natOp>Venda de mercadoria</natOp>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1000</nNF>
+        <dhEmi>2026-10-03T10:30:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>12345678000195</CNPJ>
+        <xNome>Papelaria Ipê Amarelo Ltda</xNome>
+        <enderEmit>
+          <xMun>Belo Horizonte</xMun>
+          <UF>MG</UF>
+        </enderEmit>
+      </emit>
+      <dest>
+        <CNPJ>98765432000198</CNPJ>
+        <xNome>Empresa Exemplo Fictícia Ltda</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <xProd>Grampeador</xProd>
+          <qCom>1</qCom>
+          <vUnCom>28.50</vUnCom>
+          <vProd>28.50</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <xProd>Resma papel A4</xProd>
+          <qCom>5</qCom>
+          <vUnCom>32.90</vUnCom>
+          <vProd>164.50</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vNF>193.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+</nfeProc>

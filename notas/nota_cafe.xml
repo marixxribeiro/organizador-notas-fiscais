@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+    <infNFe Id="NFe31261134567890000130550010000010511581813960" versao="4.00">
+      <ide>
+        <cUF>31</cUF>
+        <natOp>Venda de mercadoria</natOp>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1051</nNF>
+        <dhEmi>2026-11-17T10:30:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>34567890000130</CNPJ>
+        <xNome>Tech Minas Informática Ltda</xNome>
+        <enderEmit>
+          <xMun>Belo Horizonte</xMun>
+          <UF>MG</UF>
+        </enderEmit>
+      </emit>
+      <dest>
+        <CNPJ>98765432000198</CNPJ>
+        <xNome>Empresa Exemplo Fictícia Ltda</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <xProd>Mouse sem fio</xProd>
+          <qCom>7</qCom>
+          <vUnCom>89.90</vUnCom>
+          <vProd>629.30</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <xProd>Cabo HDMI 2m</xProd>
+          <qCom>2</qCom>
+          <vUnCom>39.90</vUnCom>
+          <vProd>79.80</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vNF>709.10</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+</nfeProc>

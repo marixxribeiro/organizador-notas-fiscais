@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+    <infNFe Id="NFe31261056789012000100550010000010321395870394" versao="4.00">
+      <ide>
+        <cUF>31</cUF>
+        <natOp>Venda de mercadoria</natOp>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1032</nNF>
+        <dhEmi>2026-10-29T10:30:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>56789012000100</CNPJ>
+        <xNome>Gráfica Pão de Queijo Ltda</xNome>
+        <enderEmit>
+          <xMun>Belo Horizonte</xMun>
+          <UF>MG</UF>
+        </enderEmit>
+      </emit>
+      <dest>
+        <CNPJ>98765432000198</CNPJ>
+        <xNome>Empresa Exemplo Fictícia Ltda</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <xProd>Panfleto mil un.</xProd>
+          <qCom>9</qCom>
+          <vUnCom>180.00</vUnCom>
+          <vProd>1620.00</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <xProd>Cartão de visita mil un.</xProd>
+          <qCom>7</qCom>
+          <vUnCom>150.00</vUnCom>
+          <vProd>1050.00</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vNF>2670.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+</nfeProc>

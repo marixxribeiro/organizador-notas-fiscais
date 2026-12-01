@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+    <infNFe Id="NFe31261123456789000195550010000010431551769556" versao="4.00">
+      <ide>
+        <cUF>31</cUF>
+        <natOp>Venda de mercadoria</natOp>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1043</nNF>
+        <dhEmi>2026-11-10T10:30:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>23456789000195</CNPJ>
+        <xNome>Café Serra Verde Comércio ME</xNome>
+        <enderEmit>
+          <xMun>Belo Horizonte</xMun>
+          <UF>MG</UF>
+        </enderEmit>
+      </emit>
+      <dest>
+        <CNPJ>98765432000198</CNPJ>
+        <xNome>Empresa Exemplo Fictícia Ltda</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <xProd>Açúcar 5kg</xProd>
+          <qCom>3</qCom>
+          <vUnCom>22.40</vUnCom>
+          <vProd>67.20</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <xProd>Filtro de papel 103</xProd>
+          <qCom>4</qCom>
+          <vUnCom>6.80</vUnCom>
+          <vProd>27.20</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vNF>94.40</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+</nfeProc>
